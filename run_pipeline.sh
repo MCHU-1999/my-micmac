@@ -17,7 +17,7 @@ set -euo pipefail
 cd "$1"
 
 PAT='20FE.*\.tif'
-ORI=Compense-Figee5
+ORI=Compense-Figee5-IGN69
 OFFSET='[574000,6276000,0]'
 LOG=timings.txt
 
